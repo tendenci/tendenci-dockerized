@@ -36,12 +36,12 @@ function install_tendenci()
 
     #Install theme
     echo "Installing theme" && echo ""
-    mkdir "$TENDENCI_PROJECT_ROOT"/themes/tendenci2020
+    mkdir -p "$TENDENCI_PROJECT_ROOT"/themes/juniper
     cd "$TENDENCI_INSTALL_DIR"
     PACKAGE_ORIGIN=$(pip3 show tendenci | grep Location:)
-    THEME_ORIGIN=${PACKAGE_ORIGIN//"Location: "/}"/tendenci/themes/t7-tendenci2020"
+    THEME_ORIGIN=${PACKAGE_ORIGIN//"Location: "/}"/tendenci/themes/juniper"
     cd $THEME_ORIGIN
-    cp -r ./* "$TENDENCI_PROJECT_ROOT"/themes/tendenci2020
+    cp -r ./* "$TENDENCI_PROJECT_ROOT"/themes/juniper
 
     # Preparing directories
     echo "Preparing directories" && echo ""

@@ -68,6 +68,7 @@ function initial_setup
     
     "$PYTHON" manage.py initial_migrate 
     "$PYTHON" manage.py deploy
+    "$PYTHON" manage.py collectstatic --noinput
     "$PYTHON" manage.py load_tendenci_defaults
     "$PYTHON" manage.py update_dashboard_stats
     "$PYTHON" manage.py set_setting site global siteurl "$SITE_URL" 	
